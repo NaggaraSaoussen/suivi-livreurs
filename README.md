@@ -1,4 +1,3 @@
-
 # Suivi de la performance des livreurs
 
 Application de suivi des tournées de livraison (dernier kilomètre) : saisie des résultats d'une tournée, liste filtrable, tableau de bord par livreur et mise en évidence des livreurs sous les objectifs.
@@ -15,11 +14,13 @@ Application de suivi des tournées de livraison (dernier kilomètre) : saisie de
 ### 1. Récupérer le projet
 
 ```bash
-git https://github.com/NaggaraSaoussen/suivi-livreurs.git
+git clone https://github.com/NaggaraSaoussen/suivi-livreurs.git
 cd suivi-livreurs
 ```
 
 ### 2. Base de données
+
+Le script de création des tables est dans **`db/schema.sql`**. Les données de test sont dans `db/seed.sql`.
 
 1. Créer une base nommée `livreurs` (avec pgAdmin, ou `psql -U postgres -c "CREATE DATABASE livreurs;"`).
 2. Exécuter `db/schema.sql` dans cette base : création des tables.
@@ -31,6 +32,8 @@ Avec `psql` :
 psql -U postgres -d livreurs -f db/schema.sql
 psql -U postgres -d livreurs -f db/seed.sql
 ```
+
+Avec pgAdmin : clic droit sur la base `livreurs`, *Query Tool*, ouvrir le fichier, puis F5.
 
 ### 3. Backend (http://localhost:3000)
 
@@ -96,6 +99,7 @@ Ouvrir http://localhost:5173.
 suivi-livreurs/
 ├── backend/    API NestJS
 ├── frontend/   Application React
+├── db/         schema.sql (création des tables) et seed.sql (données de test)
 └── README.md
 ```
 
