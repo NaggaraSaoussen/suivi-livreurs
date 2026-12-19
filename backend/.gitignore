@@ -1,0 +1,21 @@
+# Dépendances
+node_modules/
+
+# Variables d'environnement (mots de passe) : on garde seulement .env.example
+.env
+.env.*
+!.env.example
+
+# Builds
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Système et éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
